@@ -1,0 +1,9 @@
+Parametro,S1_Dropout,ST_Dropout,S1_CCC,ST_CCC
+tasa_desercion_base,0.7278,0.7278,0.0001,0.0002
+tiempo_maduracion_curricular,0.1855,0.1848,0.0002,0.0003
+tasa_degradacion_ka,0.0843,0.0847,1.0047,1.0043
+tasa_contagio_pares,0.0002,0.0001,0.0009,0.0005
+presion_basal_entregas,0.0001,0.0001,0.0004,0.0003
+constante_aprendizaje_kc,-0.0004,0.0,0.0,0.0
+coeficiente_aislamiento_ks,-0.0003,0.0,-0.0001,0.0
+factor_histeresis_rescate,0.0,0.0,0.0,0.0
