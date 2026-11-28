@@ -1,0 +1,22 @@
+{
+  "title": "Replication Package & Interactive RK4 Simulator: Mitigating Cognitive Offloading and Surrender in AI-Augmented Software Engineering Cohorts",
+  "upload_type": "software",
+  "description": "Conserved 9-stock, 13-flow System Dynamics model (XMILE), Python RK4/Barlas/Sobol verification suite, and interactive browser-native flight simulator (Computers & Education).",
+  "creators": [
+    {
+      "name": "Parra Valencia, Jorge Andrick",
+      "affiliation": "Universidad Autonoma de Bucaramanga (UNAB), Bucaramanga, Colombia"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "System Dynamics",
+    "Cognitive Offloading",
+    "Generative AI",
+    "Higher Education",
+    "Computers & Education",
+    "Sobol Sensitivity"
+  ],
+  "publication_date": "2026-11-27"
+}
